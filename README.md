@@ -15,7 +15,7 @@
 
 | Coluna | Descrição | Unidade |
 |---|---|---|
-| `data` | dia | – |
+| `data` | data e hora | – |
 | `mp25` | **alvo**: concentração média diária | µg/m³ |
 | `temp` | temperatura do ar | °C |
 | `ur` | umidade relativa | % |
@@ -39,12 +39,21 @@
 | Coluna | Descrição | Unidade |
 |---|---|---|
 | `data` | data e hora | – |
-| `o3` | ozônio | µg/m³ |
+| `o3` | ozônio superficial | µg/m³ |
 | `no` | óxido nítrico | µg/m³ |
 | `no2` | dióxido de nitrogênio | µg/m³ |
 | `mp25` | material particulado fino (MP2,5) | µg/m³ |
 | `mp10` | material particulado (MP10) | µg/m³ |
 | `co` | monóxido de carbono | µg/m³ |
+
+## Etapas
+
+1. Carregar os dados.
+2. Explorar as séries e os valores faltantes.
+3. Dividir os dados em treino e validação.
+4. Ajustar o modelo no treino.
+5. Avaliar o modelo na validação com as métricas abaixo.
+6. Entregar um código único (ou separado) que resolve A e B.
 
 ## Métricas
 
