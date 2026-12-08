@@ -40,7 +40,7 @@
 |---|---|---|
 | `data` | data e hora | – |
 | `o3` | ozônio | µg/m³ |
-| `no` | monóxido de nitrogênio | µg/m³ |
+| `no` | óxido nítrico | µg/m³ |
 | `no2` | dióxido de nitrogênio | µg/m³ |
 | `mp25` | material particulado fino (MP2,5) | µg/m³ |
 | `mp10` | material particulado (MP10) | µg/m³ |
