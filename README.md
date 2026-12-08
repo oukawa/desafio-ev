@@ -1,10 +1,14 @@
 # Escola de verão: Matemática Industrial e IA
-## Desafio: predição e reconstrução de poluentes atmosféricos
 
-# Arquivos e variáveis
+**Desafio: predição e reconstrução de poluentes atmosféricos**
 
-## A. Material Particulado fino (≤ 2,5µm, `pm25_diário.csv`)
-# Objetivo: predição ao longo do tempo
+---
+
+## Arquivos e variáveis
+
+### A. Material Particulado fino (≤ 2,5 µm) – `pm25_diário.csv`
+
+**Objetivo:** predição ao longo do tempo.
 
 - **Resolução temporal:** diária (uma observação por dia).
 - **Período:** 17/07/2018 a 21/04/2022.
@@ -25,11 +29,12 @@
 | `dia_juliano` | dia do ano (1 a 366) | – |
 | `tempo_unix` | segundos desde 01/01/1970 | s |
 
-## B. Poluentes regulamentados (`poluentes_horário.csv`)
-# Objetivo: reconstrução de dados faltantes
+### B. Poluentes regulamentados – `poluentes_horário.csv`
+
+**Objetivo:** reconstrução de dados faltantes.
 
 - **Resolução temporal:** horária (uma observação por hora).
-- **Período:** 11/06/2024 a 22/08/2024
+- **Período:** 11/06/2024 a 22/08/2024.
 
 | Coluna | Descrição | Unidade |
 |---|---|---|
@@ -43,8 +48,9 @@
 
 ## Métricas
 
-R², RMSE e MAPE
+R², RMSE e MAPE.
 
-G. Oukawa; G. Tomiasi
+---
+
+G. Oukawa; G. Tomiasi  
 LSNIA, 2026
-
